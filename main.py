@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Write an iced matcha latte recipe in grams to /output/entry.txt.
+Revision: gram weights and water temperature stay paired.
 
 At most 500 characters: ceremonial matcha, water, milk, sweetener
 and ice, every quantity in grams, with sift-and-whisk steps, a
